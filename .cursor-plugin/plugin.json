@@ -1,0 +1,24 @@
+{
+  "name": "jiy",
+  "displayName": "Jiy",
+  "version": "1.0.0",
+  "description": "Connect Jiy, the AI bookkeeping platform for Dutch ZZP businesses. Read invoices, missing documents, unmatched bank payments, and BTW (VAT) summaries, and save invoice proposals for human approval through Jiy's OAuth MCP server.",
+  "author": {
+    "name": "Jiyan world",
+    "url": "https://jiy.app"
+  },
+  "homepage": "https://jiy.app",
+  "repository": "https://github.com/JiyanWorld/jiy-plugin",
+  "license": "MIT",
+  "keywords": [
+    "accounting",
+    "bookkeeping",
+    "btw",
+    "vat",
+    "zzp",
+    "netherlands",
+    "invoices",
+    "mcp"
+  ],
+  "logo": "assets/logo.png"
+}
